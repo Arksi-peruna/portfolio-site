@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <style>
+        .letter { fill: #ffffff; }
+        @media (prefers-color-scheme: light) {
+            .letter { fill: #0d0d0d; }
+        }
+    </style>
+    <g transform="matrix(2.20087,0,0,2.20087,-317.015,-66.6693)">
+        <path d="M155.814,253.026L199.302,253.026L222.918,198.018L298.662,198.018L321.414,253.026L364.902,253.026L275.622,40.194L244.518,40.194L155.814,253.026ZM237.318,160.29L260.07,95.778L282.822,160.29L237.318,160.29Z" class="letter" style="fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-156,-21.792)">
+        <circle cx="560.088" cy="417" r="95" style="fill:rgb(98,203,128);"/>
+    </g>
+</svg>
